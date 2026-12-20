@@ -5,7 +5,7 @@ go 1.27.0
 toolchain go1.27.1
 
 require (
-	github.com/go-viper/mapstructure/v2 v2.5.0
+	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/golangci/plugin-module-register v0.1.2
 	github.com/pkg/errors v0.9.1
 	github.com/stretchr/testify v1.12.1
